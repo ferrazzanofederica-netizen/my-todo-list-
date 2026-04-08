@@ -1,0 +1,12 @@
+{
+  "name": "my-todo-list",
+  "version": "1.0.0",
+  "description": "Una semplice e bella to-do list app",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'App is ready'"
+  },
+  "keywords": ["todo", "list", "app"],
+  "author": "",
+  "license": "MIT"
+}
